@@ -8,6 +8,10 @@ then verify the result with reproducible tests. I care less about shipping a dem
 right and more about being able to explain *why* it is right, *where* it breaks, and *what
 evidence* would change the answer.
 
+**[→ Project index: everything public, with status and verification for each](https://github.com/wakkki29-commits/wakkki29-commits/blob/master/PROJECT_INDEX.md)**
+
+GitHub · [@wakkki29-commits](https://github.com/wakkki29-commits) &nbsp;|&nbsp; X · [@Wakkki888](https://x.com/Wakkki888)
+
 ---
 
 ## What I work on
@@ -70,11 +74,14 @@ commerce, which shaped how I think about product economics, fulfilment constrain
 
 ## Contact
 
-Open an issue on any repository, or reach me at open a discussion or issue on any repository (a public email is added once confirmed).
+- GitHub: [@wakkki29-commits](https://github.com/wakkki29-commits)
+- X: [@Wakkki888](https://x.com/Wakkki888)
+- Open an issue on any repository for code access, corrections or collaboration.
 
 ---
 
 <sub>This profile describes work I can show. Where a project is a design study or a synthetic
 demonstration, it is labelled that way.</sub>
+
 
 
